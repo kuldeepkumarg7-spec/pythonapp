@@ -4,6 +4,7 @@ import plotly.express as px
 df = px.data.iris()
 
 app = Dash(__name__)
+server = app.server
 
 app.layout = html.Div([
     html.H1("Iris Flower Analysis Dashboard"),
